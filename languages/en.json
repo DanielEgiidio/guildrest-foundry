@@ -1,0 +1,16 @@
+{
+	"GUILDREST.chave": "Guild key",
+	"GUILDREST.chaveDica": "Generate it in the Guildrest GM Panel (Integrations › Foundry) and paste it here. It stays in this browser only: no player in the world receives it. On another computer, paste it again.",
+	"GUILDREST.servidor": "Guildrest address",
+	"GUILDREST.servidorDica": "Leave it as is unless Guildrest asks for another.",
+	"GUILDREST.enviarPersonagens": "Send player characters",
+	"GUILDREST.enviarPersonagensDica": "Sends Guildrest the name, a short summary (class and level in D&D 5e and Pathfinder 2e), the owning user and a downscaled portrait of actors owned by a player. Turn off to send combat only.",
+	"GUILDREST.chaveRecusada": "Guildrest rejected the key: generate a new one in the GM Panel.",
+	"GUILDREST.chaveMudouDeLugar": "Guildrest: generate a new key in the GM Panel (Integrations › Foundry) and paste it here. The old key lived in a world setting that every player receives, so it may have been seen; it was moved to this browser and keeps working until you replace it.",
+	"GUILDREST.resumoClasseNivel": "{classes}, level {nivel}",
+	"GUILDREST.resumoNivel": "Level {nivel}",
+	"GUILDREST.semChaveNesteNavegador": "Guildrest: you are the active GM, but this browser has no guild key. Outside the Portal, combat and characters are not sent from here: paste the key in the module settings (it stays in this browser only).",
+	"GUILDREST.personagensRecusados": "Guildrest: some characters were rejected (portrait or data out of format). They won't be resent until they change.",
+	"GUILDREST.guildrestFora": "Guildrest: couldn't send the characters right now (server error). The module tries again when the actor changes.",
+	"GUILDREST.limiteDaGuilda": "Guildrest: the guild reached the 60-character limit; new ones were not added. The ones already there keep being updated."
+}

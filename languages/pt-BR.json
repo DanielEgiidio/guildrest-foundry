@@ -1,0 +1,16 @@
+{
+	"GUILDREST.chave": "Chave da guilda",
+	"GUILDREST.chaveDica": "Gere no Painel do Mestre da Guildrest (Integrações › Foundry) e cole aqui. Fica só neste navegador: nenhum jogador do mundo recebe a chave. Em outro computador, cole de novo.",
+	"GUILDREST.servidor": "Endereço da Guildrest",
+	"GUILDREST.servidorDica": "Deixe como está, a não ser que a Guildrest peça outro.",
+	"GUILDREST.enviarPersonagens": "Mandar os personagens dos jogadores",
+	"GUILDREST.enviarPersonagensDica": "Manda à Guildrest o nome, o resumo (classe e nível no D&D 5e e no Pathfinder 2e), o usuário dono e o retrato reduzido dos atores que têm um jogador como dono. Desligue para mandar só o combate.",
+	"GUILDREST.chaveRecusada": "A Guildrest recusou a chave: gere outra no Painel do Mestre.",
+	"GUILDREST.chaveMudouDeLugar": "Guildrest: gere uma chave nova no Painel do Mestre (Integrações › Foundry) e cole aqui. A chave antiga ficava numa configuração do mundo que todo jogador recebe, então pode ter sido vista; ela foi movida para este navegador e continua valendo até você trocar.",
+	"GUILDREST.resumoClasseNivel": "{classes}, nível {nivel}",
+	"GUILDREST.resumoNivel": "Nível {nivel}",
+	"GUILDREST.semChaveNesteNavegador": "Guildrest: você é o mestre ativo, mas este navegador não tem a chave da guilda. Fora do Portal, o combate e os personagens não saem daqui: cole a chave nas configurações do módulo (ela fica só neste navegador).",
+	"GUILDREST.personagensRecusados": "Guildrest: alguns personagens foram recusados (retrato ou dados fora do formato). Eles não serão reenviados até mudarem.",
+	"GUILDREST.guildrestFora": "Guildrest: não deu para mandar os personagens agora (erro no servidor). O módulo tenta de novo quando o ator mudar.",
+	"GUILDREST.limiteDaGuilda": "Guildrest: a guilda chegou ao limite de 60 personagens; os novos não entraram. Os que já estão continuam sendo atualizados."
+}

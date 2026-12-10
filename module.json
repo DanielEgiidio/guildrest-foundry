@@ -1,0 +1,20 @@
+{
+	"id": "guildrest-mesa",
+	"title": "Guildrest · Mesa",
+	"description": "Liga o seu mundo do Foundry à guilda na Guildrest: a vez no combate guia a palavra na Mesa e os personagens dos jogadores aparecem no perfil. Só sai a ordem do combate e, dos atores com dono jogador, o nome, um resumo curto e o retrato. Connects your Foundry world to your Guildrest guild: combat turns drive the voice table and player characters show up on member profiles.",
+	"version": "1.1.0",
+	"authors": [{ "name": "Guildrest", "url": "https://guildrest.com" }],
+	"license": "MIT",
+	"url": "https://github.com/DanielEgiidio/guildrest-foundry",
+	"bugs": "https://github.com/DanielEgiidio/guildrest-foundry/issues",
+	"readme": "https://github.com/DanielEgiidio/guildrest-foundry/blob/main/README.md",
+	"changelog": "https://github.com/DanielEgiidio/guildrest-foundry/blob/main/CHANGELOG.md",
+	"manifest": "https://app.guildrest.com/foundry/module.json",
+	"download": "https://app.guildrest.com/foundry/guildrest-mesa-v1.1.0.zip",
+	"compatibility": { "minimum": "12", "verified": "13" },
+	"esmodules": ["scripts/guildrest-mesa.js"],
+	"languages": [
+		{ "lang": "pt-BR", "name": "Português (Brasil)", "path": "languages/pt-BR.json" },
+		{ "lang": "en", "name": "English", "path": "languages/en.json" }
+	]
+}

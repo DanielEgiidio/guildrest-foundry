@@ -1,0 +1,7 @@
+{
+	"name": "guildrest-mesa",
+	"private": true,
+	"type": "module",
+	"description": "Só para os testes das regras puras (node --test); não entra no module.zip.",
+	"scripts": { "test": "node --test tests/*.test.js" }
+}
